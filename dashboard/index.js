@@ -1319,12 +1319,13 @@ app.get('/observability/coaching',
   }
 });
 
-// The organisation's logo for the report (REPORT_LOGO_FILE / REPORT_LOGO_ON_DARK_FILE). Only these two files, and
-// only image types, can be served here; an SVG gets a policy that lets it style itself and nothing else.
-app.get('/observability/brand/:which(logo|logo-on-dark)', requireAuth, (req, res) => {
+// The organisation's logo for the report and the sign-in pages (REPORT_LOGO_FILE / REPORT_LOGO_ON_DARK_FILE). Public,
+// because the sign-in pages show it before anyone is logged in. Only these two files, and only image types, can be
+// served here; an SVG gets a policy that lets it style itself and nothing else.
+app.get('/observability/brand/:which(logo|logo-on-dark)', (req, res) => {
   const logo = logoFile(req.params.which);
   if (!logo) return res.status(404).end();
-  res.set('Cache-Control', 'private, max-age=3600');
+  res.set('Cache-Control', 'public, max-age=3600');
   if (logo.type === 'image/svg+xml') res.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
   res.type(logo.type).sendFile(logo.file);
 });

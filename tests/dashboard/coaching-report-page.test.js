@@ -211,9 +211,9 @@ describe('the page', () => {
     expect(view.toLowerCase()).not.toContain('silverleaf');
   });
 
-  test('the logo route needs a sign-in and serves only the two configured logos', () => {
+  test('the logo route is public (the sign-in pages show it) and serves only the two configured logos', () => {
     const route = index.slice(index.indexOf("app.get('/observability/brand/"));
-    expect(route.slice(0, 120)).toMatch(/\/observability\/brand\/:which\(logo\|logo-on-dark\)', requireAuth,/);
+    expect(route.slice(0, 120)).toMatch(/\/observability\/brand\/:which\(logo\|logo-on-dark\)', \(req, res\)/);
     expect(route.slice(0, 600)).toContain('logoFile(req.params.which)');
   });
 
