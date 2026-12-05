@@ -6,7 +6,7 @@
   <title><%= title %> - <%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %> Observability Portal</title>
   <link rel="stylesheet" href="/css/main.css">
   <link rel="stylesheet" href="/css/brand-theme.css">
-  <link rel="icon" type="image/png" href="/images/rumi-logo.png">
+  <% if (typeof brand !== 'undefined' && brand.hasLogo) { %><link rel="icon" href="/observability/brand/logo"><% } else { %><link rel="icon" type="image/png" href="/images/rumi-logo.png"><% } %>
   <style>
     /* Dual-Thumb Range Slider - Airbnb-style */
     .timeline-container {

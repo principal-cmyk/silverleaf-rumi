@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><%= video.topic %> - AI Video Detail</title>
-  <link rel="icon" type="image/png" href="/images/rumi-logo.png">
+  <% if (typeof brand !== 'undefined' && brand.hasLogo) { %><link rel="icon" href="/observability/brand/logo"><% } else { %><link rel="icon" type="image/png" href="/images/rumi-logo.png"><% } %>
   <link rel="stylesheet" href="/css/main.css">
   <link rel="stylesheet" href="/css/brand-theme.css">
   <style>
