@@ -6,7 +6,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 ## Children (all, generated)
 | path | purpose |
 |---|---|
-| `config/` | → (no door; 2 files) |
+| `config/` | (no description yet) → `config/CLAUDE.md` |
 | `database/` | SQL layer: analytics queries, migration runner and migration files → `database/CLAUDE.md` |
 | `docs/` | Operator notes: DNS runbook, partner RBAC, API health, media, Postman collection → `docs/CLAUDE.md` |
 | `lib/` | Small pure helpers: CSP, rate limits, proxy IP, URL redaction, safe JSON → `lib/CLAUDE.md` |
@@ -39,38 +39,38 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 
 ## Who reads this (all, generated)
 - `index.js` ← imported by `dashboard/cluster.js:69:6e322920`
-- `package.json` ← imported by `dashboard/index.js:3331:18bc4d40`
+- `package.json` ← imported by `dashboard/index.js:3383:18bc4d40`
 - column `access_scopes.dashboard_user_id` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/services/auth.service.js:45:ab5cd5e1`
-- column `coaching_sessions.analysis_data` (written by `index.js`) ← read by `bot/scripts/generate-coaching-excel.js:39:32a5a57f` · `bot/shared/services/coaching/coaching-trend.service.js:82:8162476b` · `bot/shared/services/coaching/fidelity/fidelity-recompute.service.js:26:27a77faa` · `bot/shared/services/coaching/reflective-conversation.service.js:42:9a821017` (+17: `python3 kg/kg.py who-reads coaching_sessions.analysis_data`)
-- column `dashboard_users.email` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:485:f2112f9b` · `dashboard/services/auth.service.js:231:19a724f0` · `dashboard/services/byof.service.js:359:3df8e978`
+- column `coaching_sessions.analysis_data` (written by `index.js`) ← read by `bot/scripts/generate-coaching-excel.js:39:32a5a57f` · `bot/shared/services/coaching/coaching-trend.service.js:82:8162476b` · `bot/shared/services/coaching/fidelity/fidelity-recompute.service.js:26:27a77faa` · `bot/shared/services/coaching/reflective-conversation.service.js:38:e59d974c` (+17: `python3 kg/kg.py who-reads coaching_sessions.analysis_data`)
+- column `dashboard_users.email` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:500:f2112f9b` · `dashboard/services/auth.service.js:231:19a724f0` · `dashboard/services/byof.service.js:359:3df8e978`
 - column `dashboard_users.is_active` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/services/auth.service.js:21:f8c426e2` · `dashboard/services/byof.service.js:359:3df8e978`
 - column `dashboard_users.password_hash` (written by `index.js`, `test-rls-with-supabase-client.js`) ← read by `dashboard/services/auth.service.js:190:7a1021df`
 - column `dashboard_users.role` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/services/auth.service.js:231:19a724f0` · `dashboard/services/byof.service.js:359:3df8e978`
-- column `dashboard_users.username` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:485:f2112f9b` · `dashboard/services/ama.service.js:185:0c330467` · `dashboard/services/auth.service.js:20:824c5b0f` · `dashboard/services/byof.service.js:359:3df8e978`
+- column `dashboard_users.username` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:500:f2112f9b` · `dashboard/services/ama.service.js:185:0c330467` · `dashboard/services/auth.service.js:20:824c5b0f` · `dashboard/services/byof.service.js:359:3df8e978`
 - table `access_scopes` whole row (`*`) (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/services/auth.service.js:44:d2b02c3e`?
-- table `coaching_sessions` whole row (`*`) (written by `index.js`) ← read by `bot/shared/handlers/text-message.handler.js:1262:d2b02c3e`? · `bot/shared/handlers/voice-message.handler.js:701:d2b02c3e`? · `bot/shared/routes/observe-form-endpoint.js:127:d2b02c3e`? · `bot/shared/services/coaching-orchestrator.service.js:224:d2b02c3e`? (+6: `python3 kg/kg.py who-reads coaching_sessions`)
+- table `coaching_sessions` whole row (`*`) (written by `index.js`) ← read by `bot/shared/handlers/text-message.handler.js:1272:d2b02c3e`? · `bot/shared/handlers/voice-message.handler.js:701:d2b02c3e`? · `bot/shared/routes/observe-form-endpoint.js:127:d2b02c3e`? · `bot/shared/services/coaching-orchestrator.service.js:228:d2b02c3e`? (+6: `python3 kg/kg.py who-reads coaching_sessions`)
 - table `dashboard_users` whole row (`*`) (written by `index.js`) ← read by `dashboard/services/auth.service.js:19:d2b02c3e`?
 - table `access_scopes` (written by `test-rls-with-supabase-client.js`) ← read by `dashboard/services/access-scope.service.js:49:4c770aa9`? · `dashboard/services/auth.service.js:43:2be8f4d7`?
-- table `coaching_sessions` (written by `index.js`) ← read by `bot/scripts/generate-coaching-excel.js:27:5911672a`? · `bot/shared/handlers/image-message.handler.js:107:5911672a`? · `bot/shared/handlers/text-message.handler.js:1261:5911672a`? · `bot/shared/handlers/voice-message.handler.js:700:5911672a`? (+49: `python3 kg/kg.py who-reads coaching_sessions`)
-- table `dashboard_users` (written by `index.js`, `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:484:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? · `dashboard/middleware/rbac/feature-access.js:53:9a69d293`? · `dashboard/middleware/rbac/rbac.js:49:9a69d293`? (+6: `python3 kg/kg.py who-reads dashboard_users`)
+- table `coaching_sessions` (written by `index.js`) ← read by `bot/scripts/generate-coaching-excel.js:27:5911672a`? · `bot/shared/handlers/image-message.handler.js:107:5911672a`? · `bot/shared/handlers/text-message.handler.js:1271:5911672a`? · `bot/shared/handlers/voice-message.handler.js:700:5911672a`? (+51: `python3 kg/kg.py who-reads coaching_sessions`)
+- table `dashboard_users` (written by `index.js`, `test-rls-with-supabase-client.js`) ← read by `dashboard/index.js:499:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? · `dashboard/middleware/rbac/feature-access.js:53:9a69d293`? · `dashboard/middleware/rbac/rbac.js:49:9a69d293`? (+6: `python3 kg/kg.py who-reads dashboard_users`)
 - table `invitations` (written by `index.js`) ← read by `dashboard/services/invitation.service.js:60:dbabc154`?
 - env `ADMIN_PASSWORD` read at `dashboard/test-login.js:9:68b2e053`
-- env `ADMIN_PASSWORD_HASH` read at `dashboard/index.js:174:4a55f6fa` · `dashboard/test-login.js:12:fade072a`
-- env `ADMIN_USERNAME` read at `dashboard/index.js:173:f83ca370`
-- env `BROADCAST_PASSWORD` read at `dashboard/index.js:2775:3668487d`
+- env `ADMIN_PASSWORD_HASH` read at `dashboard/index.js:180:4a55f6fa` · `dashboard/test-login.js:12:fade072a`
+- env `ADMIN_USERNAME` read at `dashboard/index.js:179:f83ca370`
+- env `BROADCAST_PASSWORD` read at `dashboard/index.js:2827:3668487d`
 - env `CLUSTER_ENABLED` read at `dashboard/cluster.js:17:06847e1e`
 - env `CLUSTER_WORKERS` read at `dashboard/cluster.js:16:aa843f44`
-- env `DASHBOARD_PORT` read at `dashboard/index.js:152:8d77e70c`
-- env `DATABASE_URL` read at `dashboard/index.js:3416:309500d1`
-- env `NODE_ENV` read at `dashboard/index.js:3344:3d55fed5`
-- env `PORT` read at `dashboard/index.js:152:8d77e70c`
-- env `PORTAL_URL` read at `dashboard/index.js:308:f16b34e0`
-- env `REDIS_URL` read at `dashboard/index.js:198:6f542357`
-- env `SESSION_COOKIE_NAME` read at `dashboard/index.js:271:79b1f2a1`
-- env `SESSION_SECRET` read at `dashboard/index.js:270:982a5641`
+- env `DASHBOARD_PORT` read at `dashboard/index.js:158:8d77e70c`
+- env `DATABASE_URL` read at `dashboard/index.js:3468:309500d1`
+- env `NODE_ENV` read at `dashboard/index.js:3396:3d55fed5`
+- env `PORT` read at `dashboard/index.js:158:8d77e70c`
+- env `PORTAL_URL` read at `dashboard/index.js:323:f16b34e0`
+- env `REDIS_URL` read at `dashboard/index.js:213:6f542357`
+- env `SESSION_COOKIE_NAME` read at `dashboard/index.js:286:79b1f2a1`
+- env `SESSION_SECRET` read at `dashboard/index.js:285:982a5641`
 - env `SUPABASE_SERVICE_ROLE_KEY` read at `dashboard/test-rls-with-supabase-client.js:10:8817679a`
 - env `SUPABASE_URL` read at `dashboard/test-rls-with-supabase-client.js:9:58448145`
-- env `WEBSITE_URL` read at `dashboard/index.js:307:2dd1e187`
+- env `WEBSITE_URL` read at `dashboard/index.js:322:2dd1e187`
 - env `WORKER_MODE` read at `dashboard/entrypoint.js:16:7b8b694c`
 
 ## Tests (all, generated)

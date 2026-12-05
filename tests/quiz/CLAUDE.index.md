@@ -10,6 +10,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `helpers/` | Shared stubs and fixtures for quiz suites: Supabase fakes, solver, KaTeX, PDF ink readers → `helpers/CLAUDE.md` |
 | `__snapshots__/` | → (not mapped: excluded; 1 files) |
 | `base-ten-thousands.test.js` | Pins the base_ten place-value mat's new thousands place: cube/bundle drawing, column order in Urdu, digest guidance |
+| `brand-palette.test.js` | (unmapped) |
 | `classic-quiz-recovers-own-sessions.test.js` | Pins that QuizSessionService.getActiveState recovers only roster sessions on a Redis miss, not class-quiz ones |
 | `lesson-quiz-bullmq-poll.test.js` | Pins that sqs-worker polls the BullMQ quiz queue when QUEUE_DRIVER=bullmq without SQS_QUIZ_QUEUE_URL |
 | `lesson-quiz-fifo-delay.test.js` | Pins that a delayed quiz_nudge_teacher is dropped, not re-queued in a tight loop, on a FIFO queue that ignores delay |

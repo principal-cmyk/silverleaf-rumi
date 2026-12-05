@@ -321,7 +321,8 @@ function renderLeaderboardHtml(d) {
   </div></body></html>`;
 }
 
-module.exports = renderLeaderboardHtml;
+// Stock palette colours become the deployment's own brand colours (identity when none is configured).
+module.exports = Object.assign((...args) => require('./quiz-brand').rebrand(renderLeaderboardHtml(...args)), renderLeaderboardHtml);
 module.exports.rankRows = rankRows;
 module.exports.visibleRows = visibleRows;
 module.exports.MAX_ROWS = MAX_ROWS;

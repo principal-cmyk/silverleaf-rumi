@@ -1,6 +1,6 @@
 # middleware — Express middleware: session auth, request timeouts, latency logging, RBAC
 
-<!-- kg:meta repo=rumi-platform dir=dashboard/middleware kg=68b387c08ea5 gen=a0614e782570 overflow=0 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=dashboard/middleware kg=eabfd35ab50e gen=7f0f108e372e overflow=0 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `auth.js` — requireAuth, requireAdmin, addUserToLocals
@@ -17,9 +17,9 @@
 | `timeout.js` | Per-route request timeouts (30s default, 120s for GPT routes, 10s static). |
 
 ## Who reads this (generated)
-- `auth.js` ← imported by `dashboard/index.js:18:4e45b290`
-- `latency-logger.js` ← imported by `dashboard/index.js:20:93d3201a`
-- `timeout.js` ← imported by `dashboard/index.js:19:f961953a`
+- `auth.js` ← imported by `dashboard/index.js:20:4e45b290`
+- `latency-logger.js` ← imported by `dashboard/index.js:22:93d3201a`
+- `timeout.js` ← imported by `dashboard/index.js:21:f961953a`
 
 ## Never (human)
 _None found in code comments, tests or git log for this directory._

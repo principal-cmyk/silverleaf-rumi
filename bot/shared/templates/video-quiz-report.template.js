@@ -617,4 +617,5 @@ ${RTL ? '.roster>.label{padding-top:10px}' : ''}
 </body></html>`;
 }
 
-module.exports = renderVideoQuizReportHtml;
+// Stock palette colours become the deployment's own brand colours (identity when none is configured).
+module.exports = Object.assign((...args) => require('./quiz-brand').rebrand(renderVideoQuizReportHtml(...args)), renderVideoQuizReportHtml);

@@ -1,6 +1,6 @@
 # score-adapters — Per-framework adapters turning analysis_data into hero scorecard groups
 
-<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/report-v2/score-adapters kg=97425df56698 gen=a91076024cae overflow=0 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/report-v2/score-adapters kg=9dd661abe2f7 gen=a91076024cae overflow=0 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `dispatch.js` — routes a framework key to its adapter, empty scorecard if unknown

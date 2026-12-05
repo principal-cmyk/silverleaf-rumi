@@ -5,6 +5,8 @@
  */
 
 require('dotenv').config();
+// Local dev: also pick up the repo-root .env (dotenv never overrides vars already set).
+require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
 const express = require('express');
 const session = require('express-session');
 const RedisStore = require('connect-redis').default;
@@ -49,7 +51,9 @@ const {
 } = require('./database/queries');
 
 // Coaching Observability Service
-const { getSessionReport, buildReportView } = require('./services/coaching-report.service');
+const { getSessionReport, getTeacherTrend, buildReportView } = require('./services/coaching-report.service');
+const { getReportBrand, logoFile } = require('./config/report-brand');
+const { buildThemeCss } = require('./lib/brand-theme');
 const { getCoachingSessions, getStatusStats } = require('./services/coaching-observability.service');
 
 // Transcript UX Helpers 
@@ -181,6 +185,15 @@ if (!ADMIN_PASSWORD_HASH) {
 // Middleware
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
+// The organisation's colours and fonts for every admin view (lib/brand-theme.js); empty when none are configured.
+const BRAND_THEME_CSS = buildThemeCss();
+app.get('/css/brand-theme.css', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300').type('text/css').send(BRAND_THEME_CSS);
+});
+app.use((req, res, next) => {
+  res.locals.brand = getReportBrand();
+  next();
+});
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Latency logging middleware 
@@ -1306,6 +1319,17 @@ app.get('/observability/coaching',
   }
 });
 
+// The organisation's logo for the report and the sign-in pages (REPORT_LOGO_FILE / REPORT_LOGO_ON_DARK_FILE). Public,
+// because the sign-in pages show it before anyone is logged in. Only these two files, and only image types, can be
+// served here; an SVG gets a policy that lets it style itself and nothing else.
+app.get('/observability/brand/:which(logo|logo-on-dark)', (req, res) => {
+  const logo = logoFile(req.params.which);
+  if (!logo) return res.status(404).end();
+  res.set('Cache-Control', 'public, max-age=3600');
+  if (logo.type === 'image/svg+xml') res.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
+  res.type(logo.type).sendFile(logo.file);
+});
+
 // One lesson's full report. Same access rules as the list, read through the same scoped client.
 app.get('/observability/coaching/:sessionId/report',
   requireAuth,
@@ -1319,7 +1343,10 @@ app.get('/observability/coaching/:sessionId/report',
         title: 'Not found', message: 'That coaching session was not found', error: '',
       });
     }
-    res.render('coaching-report', { title: 'Observation report', report: buildReportView(row) });
+    const trend = await getTeacherTrend(req.dbClient, row);
+    res.render('coaching-report', {
+      title: 'Observation report', report: buildReportView(row, trend), brand: getReportBrand(),
+    });
   } catch (error) {
     console.error('Coaching report error:', error);
     res.status(500).render('error', {

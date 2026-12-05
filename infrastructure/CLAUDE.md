@@ -1,6 +1,6 @@
 # infrastructure — Install-time infra: DB schema and migrations, scripts, local stack, Railway
 
-<!-- kg:meta repo=rumi-platform dir=infrastructure kg=21818ce14ecd gen=fe3c8d4c4e1e overflow=0 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=infrastructure kg=0672b5102fbc gen=c825ff81e38c overflow=0 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `supabase/00_complete-schema.sql` — full fresh-install schema
@@ -12,7 +12,7 @@
 | path | purpose |
 |---|---|
 | `local/` | No-Docker local stack (Postgres, PostgREST, proxy, Redis) for development → `local/CLAUDE.md` |
-| `railway/` | → (no door; 2 files) |
+| `railway/` | (no description yet) → `railway/CLAUDE.md` |
 | `scripts/` | Node scripts that create and migrate the database and test connections → `scripts/CLAUDE.md` |
 | `supabase/` | Canonical schema (00), RLS (01), seed (02), verify script and migrations → `supabase/CLAUDE.md` |
 | `sync/` | Maintainer-only config for syncing internal code into this public repo → `sync/CLAUDE.md` |

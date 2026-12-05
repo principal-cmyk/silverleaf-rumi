@@ -19,6 +19,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `column-completeness.test.js` | Checks every column the bot writes or reads exists in 00_complete-schema.sql, including ALTER ADD COLUMN reconciles |
 | `config-overrides.test.js` | Pins env-var overrides of constants (voice IDs, rate-limit threshold) in utils/constants |
 | `customization-doc-accuracy.test.js` | Fails if docs/customization.md cites a file path that does not exist, keeping the agent map accurate |
+| `dashboard-local-only.test.js` | (unmapped) |
 | `db-setup.test.js` | Pins db-setup telling apart the three Supabase states: ready, no tables, and no way to create them |
 | `doctor-wording.test.js` | Pins npm run doctor copy: optional vars do not claim the bot will not start; dual-gate notes are shown |
 | `doctor.test.js` | Pins doctor preflight: missing required vars fail, throwing probes report fail, features follow env keys |

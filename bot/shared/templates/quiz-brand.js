@@ -22,7 +22,7 @@
  */
 
 /** The default palette: one dark ground, one accent, and their tints. */
-const PALETTE = {
+const STOCK_PALETTE = {
   slate: '#333748',        // the dark ground
   slateLight: '#4B5168',   // raised slate (tier grounds, tints)
   green: '#47BA7D',        // the accent
@@ -35,6 +35,45 @@ const PALETTE = {
   ink: '#232735',
   muted: '#5A6272',
 };
+
+const { reportColours, shade, rgb } = require('../config/report-colours');
+
+/**
+ * The palette a deployment actually renders with: the stock one, or one built from its brand colours (see
+ * config/report-colours.js) — primary becomes the dark ground, accent the highlight on it.
+ */
+function brandedPalette(c) {
+  return {
+    slate: c.primary,
+    slateLight: shade(c.primary, 255, 0.15),
+    green: c.accent,
+    greenDeep: shade(c.accent, 0, 0.2),
+    greenMuted: shade(c.accent, 0, 0.35),
+    greenPale: c.accent,
+    greenWash: shade(c.accent, 255, 0.7),
+    charcoal: shade(c.primary, 0, 0.45),
+    charcoalLight: shade(c.primary, 255, 0.1),
+    ink: shade(c.primary, 0, 0.5),
+    muted: c.neutral,
+  };
+}
+const _colours = reportColours();
+const PALETTE = _colours ? brandedPalette(_colours) : STOCK_PALETTE;
+
+/**
+ * Swap every stock-palette colour in a finished piece of HTML/CSS/SVG for the deployment's own, so the literals that
+ * live in the card and figure renderers follow the brand too. The identity function when no brand is configured.
+ */
+function rebrand(text) {
+  if (!_colours || typeof text !== 'string') return text;
+  let out = text;
+  for (const key of Object.keys(STOCK_PALETTE)) {
+    out = out.split(STOCK_PALETTE[key]).join(PALETTE[key]);
+    out = out.split(STOCK_PALETTE[key].toLowerCase()).join(PALETTE[key]);
+  }
+  // The stock green's translucent tints, written as rgba(71,186,125,a).
+  return out.replace(/rgba\(71,\s*186,\s*125,/g, `rgba(${rgb(PALETTE.green).join(',')},`);
+}
 
 /**
  * THE TYPE FLOOR for every teacher-facing rendered artefact.
@@ -344,7 +383,7 @@ function brandName() {
 }
 
 module.exports = {
-  PALETTE, FONTS, TYPE_FLOOR, TYPE_FLOOR_UR, RTL_TYPE_SCALE, TYPE_STEP, TYPE_STEP_UR, HEAD_SCALE,
+  PALETTE, STOCK_PALETTE, rebrand, FONTS, TYPE_FLOOR, TYPE_FLOOR_UR, RTL_TYPE_SCALE, TYPE_STEP, TYPE_STEP_UR, HEAD_SCALE,
   leadingAt, NASTALIQ, nastaliqPad, urduSpacingV2,
   headFamily, bodyFamily, scriptOf, dirOf,
   latticeSvg, diamondSvg, diamondPath, lockup, brandMark, brandName,

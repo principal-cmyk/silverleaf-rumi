@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- An office-wall page: it re-fetches itself so the morning's new brief appears without anyone touching the display. -->
   <meta http-equiv="refresh" content="<%= refreshSeconds %>">
-  <title><%= title %> - Rumi Observability Portal</title>
-  <link rel="icon" type="image/png" href="/images/rumi-logo.png">
+  <title><%= title %> - <%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %> Observability Portal</title>
+  <% if (typeof brand !== 'undefined' && brand.hasLogo) { %><link rel="icon" href="/observability/brand/logo"><% } else { %><link rel="icon" type="image/png" href="/images/rumi-logo.png"><% } %>
   <style>
     html, body { margin: 0; height: 100%; background: #0b0f17; color: #e8ecf3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }

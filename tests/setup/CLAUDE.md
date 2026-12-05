@@ -1,7 +1,7 @@
 # setup — Repo-wide guards and setup-CLI tests: schema, docs, links, requires, CI, hygiene
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=tests/setup kg=c80bcf856bb7 gen=8ed86eead95c overflow=54 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=tests/setup kg=283327eab8dc gen=a91cc97d8960 overflow=55 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `source-hygiene.test.js` — public-repo guards that fail CI on internal ticket ids or internal names in docs
@@ -19,7 +19,7 @@ Full index: `CLAUDE.index.md`
 | `fields.test.js` | Pins that every channel-required var has human prompt copy in fields.js, so no var goes unasked in setup |
 | `sql-statements.test.js` | Pins splitSqlStatements and exec-sql-helper handling one command per RPC over the real schema file |
 | `flow*` | 4 files; most used `flow-key-consistency.test.js`: Pins that setup-state and validate-flows require exactly the flows register-all-flows registers |
-| … | 74 more → `CLAUDE.index.md` |
+| … | 75 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
 - (none)

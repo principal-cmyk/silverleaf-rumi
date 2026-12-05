@@ -16,7 +16,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 
 ## Who reads this (all, generated)
 - `fico-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/fico-adapter.js:9:43d8e647` · `bot/shared/services/coaching/frameworks/framework-registry.js:18:56ca4420`
-- `framework-registry.js` ← imported by `bot/shared/services/coaching/fidelity/fidelity-recompute.service.js:49:195fa206` · `bot/shared/services/coaching/frameworks/framework-selector.js:21:49aa8acd`
+- `framework-registry.js` ← imported by `bot/shared/services/coaching/fidelity/fidelity-recompute.service.js:49:195fa206` · `bot/shared/services/coaching/reflective-conversation.service.js:29:aa603859` · `bot/shared/services/coaching/report-generator.service.js:213:aa603859` · `bot/shared/services/gpt5-mini.service.js:1132:29c1c4df` (+1: `python3 kg/kg.py who-reads framework-registry.js`)
 - `framework-selector.js` ← imported by `bot/shared/services/coaching/analysis-processor.service.js:21:aeea2696`
 - `hots-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/hots-adapter.js:9:a6cc910e` · `bot/shared/services/observe/observe-framework.js:29:908f5abe` · `bot/shared/services/coaching/frameworks/framework-registry.js:16:b63c8eac`
 - `mewaka-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/mewaka-adapter.js:14:159130a0` · `bot/shared/services/observe/observe-framework.js:30:56a95d34` · `bot/shared/services/coaching/frameworks/framework-registry.js:19:7318445b`

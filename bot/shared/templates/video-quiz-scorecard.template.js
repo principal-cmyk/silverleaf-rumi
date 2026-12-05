@@ -428,7 +428,8 @@ function renderScorecardHtml(d) {
   </div></body></html>`;
 }
 
-module.exports = renderScorecardHtml;
+// Stock palette colours become the deployment's own brand colours (identity when none is configured).
+module.exports = Object.assign((...args) => require('./quiz-brand').rebrand(renderScorecardHtml(...args)), renderScorecardHtml);
 module.exports.starsAndBadge = starsAndBadge;
 module.exports.tierMessage = tierMessage;
 module.exports.cardPalette = cardPalette;

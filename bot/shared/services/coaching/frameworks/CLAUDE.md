@@ -1,7 +1,7 @@
 # frameworks — Observation rubrics (OECD, HOTS, Teach, FICO, MEWAKA) and how one is chosen
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/frameworks kg=66935db7605f gen=00a44a43ca75 overflow=16 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/frameworks kg=d0a31bea64ce gen=85c10de45294 overflow=16 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `framework-registry.js` — single registry of rubric modules by key
@@ -18,9 +18,9 @@ Full index: `CLAUDE.index.md`
 | … | 3 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
+- `framework-registry.js` ← imported by `bot/shared/services/coaching/fidelity/fidelity-recompute.service.js:49:195fa206` · `bot/shared/services/coaching/reflective-conversation.service.js:29:aa603859` (+3)
 - `hots-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/hots-adapter.js:9:a6cc910e` · `bot/shared/services/observe/observe-framework.js:29:908f5abe` (+1)
 - `mewaka-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/mewaka-adapter.js:14:159130a0` · `bot/shared/services/observe/observe-framework.js:30:56a95d34` (+1)
-- `teach-framework.js` ← imported by `bot/shared/services/coaching/report-v2/score-adapters/teach-adapter.js:10:8084d2e6` · `bot/shared/services/observe/observe-framework.js:28:248fb8f0` (+1)
 - … 4 more → `CLAUDE.index.md`
 
 ## Never (human)

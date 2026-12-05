@@ -11,8 +11,12 @@
       <div class="flex items-center">
         <!-- Logo -->
         <div class="flex-shrink-0 flex items-center gap-3">
-          <img src="/images/rumi-logo.png" alt="Rumi logo" class="w-8 h-8 object-contain">
-          <span class="text-xl font-medium text-gray-900">Rumi Observability</span>
+          <% if (typeof brand !== 'undefined' && brand.hasLogo) { %>
+            <img src="/observability/brand/logo" alt="<%= brand.orgName || 'Logo' %>" class="h-9 w-auto object-contain">
+          <% } else { %>
+            <img src="/images/rumi-logo.png" alt="Rumi logo" class="w-8 h-8 object-contain">
+            <span class="text-xl font-medium text-gray-900">Rumi Observability</span>
+          <% } %>
         </div>
 
         <!-- Main Navigation with Dropdowns -->

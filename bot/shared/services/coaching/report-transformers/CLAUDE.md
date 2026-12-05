@@ -1,7 +1,7 @@
 # report-transformers — Per-framework analysis to generic reportData for the PDF renderers
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/report-transformers kg=966cf6b217db gen=b14140841918 overflow=12 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/shared/services/coaching/report-transformers kg=c69cfaea1865 gen=b14140841918 overflow=12 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `report-transformer-dispatch.js` — framework key to transformer; unknown falls back to OECD

@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Database Schema - Rumi Observability Portal</title>
-  <link rel="icon" type="image/png" href="/images/rumi-logo.png">
+  <title>Database Schema - <%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %> Observability Portal</title>
+  <% if (typeof brand !== 'undefined' && brand.hasLogo) { %><link rel="icon" href="/observability/brand/logo"><% } else { %><link rel="icon" type="image/png" href="/images/rumi-logo.png"><% } %>
   <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/brand-theme.css">
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.8/dist/mermaid.min.js" integrity="sha384-N3QqR/7q+xm3BGX+CBbNI8AUmRRqcsDzToy+0z1NLDI0QmTKW8zvwLvqulJgk3dP" crossorigin="anonymous"></script>
   <style>
     .table-card {

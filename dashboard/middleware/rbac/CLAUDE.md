@@ -1,6 +1,6 @@
 # rbac — Role checks, feature gating and the per-request RLS database context
 
-<!-- kg:meta repo=rumi-platform dir=dashboard/middleware/rbac kg=b72b9b48b624 gen=a0ff8d6768b0 overflow=0 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=dashboard/middleware/rbac kg=6fb5b3884132 gen=7b1de8c195f4 overflow=0 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `database-context.js` — checks out a client, SET ROLE portal_app_user, releases on response finish
@@ -18,7 +18,7 @@
 | `USAGE_EXAMPLES.md` | Examples of using setDatabaseContext, requireRole and requireFeatureAccess in Express routes. |
 
 ## Who reads this (generated)
-- `index.js` ← imported by `dashboard/index.js:27:102018cb` · `dashboard/routes/settings.js:7:a91be657`
+- `index.js` ← imported by `dashboard/index.js:29:102018cb` · `dashboard/routes/settings.js:7:a91be657`
 - `database-context.js` ← imported by `dashboard/middleware/rbac/index.js:10:c9a1c0b4`
 - `feature-access.js` ← imported by `dashboard/middleware/rbac/index.js:24:30d1a34e`
 - `rbac.js` ← imported by `dashboard/middleware/rbac/index.js:18:0a50f85d`

@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= title %> - Rumi Observability Portal</title>
-  <link rel="icon" type="image/png" href="/images/rumi-logo.png">
+  <title><%= title %> - <%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %> Observability Portal</title>
+  <% if (typeof brand !== 'undefined' && brand.hasLogo) { %><link rel="icon" href="/observability/brand/logo"><% } else { %><link rel="icon" type="image/png" href="/images/rumi-logo.png"><% } %>
   <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/brand-theme.css">
 </head>
 <body class="bg-gray-100 min-h-screen">
   <%- include("partials/navigation", { currentPage: "byof", username: user?.username || 'Guest', userRole: user?.role || 'viewer' }) %>

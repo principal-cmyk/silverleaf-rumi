@@ -1,7 +1,7 @@
 # views — EJS pages for the operator dashboard, plus nav and release-feed partials
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=dashboard/views kg=848f3554f4a8 gen=8a9a323819c5 overflow=28 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=dashboard/views kg=042567cd0cd9 gen=44462d859f79 overflow=29 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `partials/navigation.ejs` — shared nav; read it to see every page and who may see it
@@ -12,7 +12,7 @@ Full index: `CLAUDE.index.md`
 ## Children (generated)
 | path | purpose |
 |---|---|
-| `partials/` | → (no door; 2 files) |
+| `partials/` | (no description yet) → `partials/CLAUDE.md` |
 | `ab-testing.ejs` | A/B test page: lists ab_tests with variants and results; rendered by GET /observability/ab-testing in index.js. |
 | `admin-invitations.ejs` | Super-admin page to create, resend, revoke partner invitations with scope preview via /api/admin/invitations. |
 | `admin-users.ejs` | Super-admin user table: edit access scope, deactivate, bulk-deactivate dashboard users via /api/admin/users. |
@@ -22,7 +22,7 @@ Full index: `CLAUDE.index.md`
 | `brief.ejs` | Morning Brief page: cover, panels with captions and dateline for the daily or weekly brief. |
 | `broadcast-history.ejs` | Lists past WhatsApp broadcasts and their delivery status from broadcast_logs. |
 | `broadcast.ejs` | Broadcast composer: pick audience, dry-run, submit, watch stats or cancel via /api/broadcast endpoints. |
-| … | 25 more → `CLAUDE.index.md` |
+| … | 26 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
 - (none)

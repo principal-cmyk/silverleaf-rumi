@@ -23,7 +23,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `flow-response/` | → (no door; 2 tests) |
 | `gateway/` | → (no door; 10 tests) |
 | `homework/` | → (no door; 1 tests) |
-| `language/` | → (no door; 3 tests) |
+| `language/` | → (no door; 5 tests) |
 | `limits/` | → (no door; 7 tests) |
 | `menu/` | → (no door; 1 tests) |
 | `messaging/` | Tests for channel drivers and adapters: Baileys, Matrix, Slack, Discord, text flows → `messaging/CLAUDE.md` |
@@ -35,7 +35,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `quiz/` | Jest suites for the lesson quiz, class video quiz, figures and quiz PDFs → `quiz/CLAUDE.md` |
 | `reading/` | → (no door; 3 tests) |
 | `region/` | → (no door; 1 tests) |
-| `registration/` | → (no door; 9 tests) |
+| `registration/` | → (no door; 12 tests) |
 | `reports/` | → (no door; 7 tests) |
 | `routes/` | → (no door; 15 tests) |
 | `scripts/` | → (no door; 3 tests) |

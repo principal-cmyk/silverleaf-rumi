@@ -6,7 +6,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 ## Children (all, generated)
 | path | purpose |
 |---|---|
-| `partials/` | → (no door; 2 files) |
+| `partials/` | (no description yet) → `partials/CLAUDE.md` |
 | `ab-testing.ejs` | A/B test page: lists ab_tests with variants and results; rendered by GET /observability/ab-testing in index.js. |
 | `admin-invitations.ejs` | Super-admin page to create, resend, revoke partner invitations with scope preview via /api/admin/invitations. |
 | `admin-users.ejs` | Super-admin user table: edit access scope, deactivate, bulk-deactivate dashboard users via /api/admin/users. |
@@ -21,6 +21,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `byof-session.ejs` | BYOF session chat with the agent, plan view, approve and link-PR actions. |
 | `byof.ejs` | BYOF landing page listing the user's sessions and their status. |
 | `change-password.ejs` | Form for a signed-in dashboard user to change their password (POST /observability/settings/change-password). |
+| `coaching-report.ejs` | (unmapped) |
 | `coaching.ejs` | Coaching Sessions list with status and date filters and pagination; links to the transcript view. |
 | `dashboard.ejs` | Overview page of headline stats (users, lesson plans, coaching, reading) with charts from the MV-backed stats. |
 | `error.ejs` | Generic error page rendered by every route's catch block. |

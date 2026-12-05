@@ -29,6 +29,7 @@
  */
 
 const path = require('path');
+const { rebrand } = require('../../templates/quiz-brand');
 const { renderDiagram, checkOverlaps } = require('../../../vendor/lp-v9/diagrams');
 const { SIZE, C } = require('../../../vendor/lp-v9/diagrams/lib/tokens');
 const MANIFEST = require('../../../vendor/lp-v9/diagrams/types_manifest.json');
@@ -1454,7 +1455,7 @@ function figureHtml(svg, language, { questionNumber = null, total = null } = {})
   const counterFont = rtl
     ? "font-family:'Noto Nastaliq Urdu','NastaliqUrdu','Noto Naskh Arabic',serif;font-size:30px;letter-spacing:0;"
     : "font-family:'Inter','Helvetica Neue',Arial,sans-serif;font-size:26px;letter-spacing:.08em;text-transform:uppercase;";
-  return `<html lang="${escHtml(language || 'en')}"><head><meta charset="utf-8"><style>
+  return rebrand(`<html lang="${escHtml(language || 'en')}"><head><meta charset="utf-8"><style>
 ${css}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#FFFFFF}
@@ -1479,7 +1480,7 @@ html,body{background:#FFFFFF}
 <svg class="lattice" viewBox="0 0 1080 1400" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#47BA7D" stroke-width="1.5">${Chrome.latticePaths()}</g></svg>
 <div class="top" dir="${rtl ? 'rtl' : 'ltr'}">${counter}${mark}</div>
 <div class="box">${svg}</div>
-</div></body></html>`;
+</div></body></html>`);
 }
 
 function escHtml(s) {

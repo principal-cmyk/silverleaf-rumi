@@ -8,6 +8,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 |---|---|
 | `fidelity/` | Tests for lesson-plan fidelity: extract moves, grade recording, score, report → `fidelity/CLAUDE.md` |
 | `report-transformers/` | → (no door; 2 tests) |
+| `video/` | → (no door; 7 tests) |
 | `analyze-pedagogy-framework-dispatch.test.js` | Pins that analyzePedagogy's framework argument really drives prompt and scoring, not a hardcoded OECD path |
 | `coaching-card.test.js` | Pins prioritized-action generation, card image and send/button handling for coaching cards |
 | `coaching-debrief-config.test.js` | Pins NUM_REFLECTIVE_QUESTIONS as the single source for the loop bound, prompt text and few-shot arms |
@@ -32,11 +33,15 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `own-coaching-missing-column.test.js` | Pins one-time probing of coaching_sessions.observation_type so pre-migration deployments skip the filter |
 | `reflective-conversation-v12-wiring.test.js` | Source-level guard that reflective-conversation.service uses reflective_corpus and the v12 question generator |
 | `reflective-corpus-extraction.test.js` | Pins extractReflectiveCorpus output shape and that enhanceAnalysisWithReflections re-attaches the corpus |
+| `reflective-english-only.test.js` | (unmapped) |
 | `reflective-v12-question-chain.test.js` | Pins the v12 Q1/Q2/Q3 reflective chain: corpus-only Q1, guardrail retry, safe fallback, TTS script gates |
+| `reflective-voice-fallback.test.js` | (unmapped) |
 | `render-commitment-card-image.test.js` | Pins buildCardHtml script, direction, highlight wrapping and bidi spans for the commitment card, no browser needed |
 | `report-pdf-url-not-logged.test.js` | Pins generateReport storing the public report URL on the session but never logging it or its path |
 | `report-renderer-registry.test.js` | Pins getReportRenderer: hero design for OECD/HOTS/TEACH/FICO/MEWAKA, PDFKit for unknown frameworks |
+| `report-voice.test.js` | (unmapped) |
 | `score-adapters.test.js` | Pins per-framework score adapters and buildScoreViewModel group counts, names and pct rows for the hero template |
+| `see-name-do.test.js` | (unmapped) |
 | `stale-session-worker-recipient-identifier.test.js` | Pins stale-session.worker sending reminders and auto-complete notices to recipient_identifier, not users.phone_number |
 | `stuck-session-ignores-observations.test.js` | Pins the unfinished-session prompt never offering or failing a coach's observation row as the teacher's own |
 | `teach-framework.test.js` | Pins the Teach framework module: 3 areas, 9 elements, time-on-task, max 50 |
