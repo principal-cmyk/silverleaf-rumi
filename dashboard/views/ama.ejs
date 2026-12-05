@@ -178,8 +178,10 @@
     }
 
     .ama-welcome-icon {
-      width: 64px;
       height: 64px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
       margin-bottom: 24px;
       opacity: 0.8;
     }
@@ -679,7 +681,7 @@
       <div class="ama-chat-container" id="chatContainer">
         <!-- Welcome Screen (shown when no active conversation) -->
         <div class="ama-welcome" id="welcomeScreen">
-          <img src="/images/rumi-logo.png" alt="Rumi" class="ama-welcome-icon">
+          <img src="<%= (typeof brand !== 'undefined' && brand.hasLogo) ? '/observability/brand/logo' : '/images/rumi-logo.png' %>" alt="<%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %>" class="ama-welcome-icon">
           <% if (locals.isAdminView) { %>
           <h1 class="ama-greeting">
             <span class="ama-greeting-accent">AMA Chats</span> Admin View
