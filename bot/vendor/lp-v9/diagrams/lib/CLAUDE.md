@@ -1,7 +1,7 @@
 # lib — Shared helpers for diagram types: SVG builder, text measure, tokens, pictograms
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=bot/vendor/lp-v9/diagrams/lib kg=4da4b03962f9 gen=462f107678cc overflow=11 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/vendor/lp-v9/diagrams/lib kg=5107c1267d88 gen=c38a48a9302e overflow=11 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `svg.js` — builder every diagram type draws with
@@ -22,7 +22,7 @@ Full index: `CLAUDE.index.md`
 ## Who reads this (generated)
 - `svg.js` ← imported by `bot/shared/services/quiz/transcript-quiz-figure-gates.js:17:1d566be0` · `bot/vendor/lp-v9/diagrams/types/chem_equation.js:25:2648d588` (+28)
 - `pictogram.js` ← imported by `bot/shared/services/quiz/transcript-quiz-author.service.js:17:8a3298ef` · `bot/shared/services/quiz/transcript-quiz-rewrite.js:822:8a3298ef` (+6)
-- `tokens.js` ← imported by `bot/shared/services/quiz/transcript-quiz-figure.js:33:2dea0e22` · `bot/vendor/lp-v9/diagrams/types/flow.js:16:3e2a839f` (+5)
+- `tokens.js` ← imported by `bot/shared/services/quiz/transcript-quiz-figure.js:34:2dea0e22` · `bot/vendor/lp-v9/diagrams/types/flow.js:16:3e2a839f` (+5)
 - `measure.js` ← imported by `bot/vendor/lp-v9/diagrams/index.js:124:e8130734` · `bot/vendor/lp-v9/diagrams/types/numberline.js:14:3f94a543` (+2)
 - … 3 more → `CLAUDE.index.md`
 

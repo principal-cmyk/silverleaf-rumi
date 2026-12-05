@@ -1,7 +1,7 @@
 # quiz — Jest suites for the lesson quiz, class video quiz, figures and quiz PDFs
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=tests/quiz kg=247d4cb7bc5a gen=7ab60e4b4cca overflow=185 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=tests/quiz kg=bbffefd3bf63 gen=b18f6fe1850e overflow=186 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `transcript-quiz-generate.test.js` — the generate step end to end: author, validate, store, PDF, paced teacher messages
@@ -19,7 +19,7 @@ Full index: `CLAUDE.index.md`
 | `transcript-quiz-summary-truth.test.js` | Pins that the teacher sheet never presents a mistake made in class as what was taught in the summary lines |
 | `transcript-quiz-teacher-language.test.js` | Pins one stored teacher language deciding everything the teacher reads, with no fallback to transcript language |
 | `plan*` | 8 files; most used `plan-quiz-key-check.test.js`: Pins plan-quiz-key-check.service: a key contradicting the lesson plan is rewritten or dropped, never shipped |
-| … | 204 more → `CLAUDE.index.md` |
+| … | 205 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
 - (none)

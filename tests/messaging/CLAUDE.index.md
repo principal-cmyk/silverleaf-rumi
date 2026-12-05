@@ -47,6 +47,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `text-flow-definitions.test.js` | Pins the five sandbox text flows, incl. reading-assessment synthesising a routable nfm_reply for flow-response.handler |
 | `text-flow.test.js` | Pins the text-flow engine standing in for Meta Flows: registration, step-by-step run, in-memory fallback |
 | `text-handler-channel-identity.test.js` | Pins handleTextMessage splitting "mtx:<digits>" at the colon when no user is passed, creating no wrong account |
+| `worker-placement.test.js` | (unmapped) |
 
 ## Who reads this (all, generated)
 - (none)

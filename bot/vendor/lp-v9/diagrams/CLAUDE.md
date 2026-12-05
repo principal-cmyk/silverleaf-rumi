@@ -1,7 +1,7 @@
 # diagrams — Registry of diagram kinds, each drawing an SVG from a small JSON spec
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=bot/vendor/lp-v9/diagrams kg=d0e9b7939ca4 gen=4efb6a8c8c58 overflow=5 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/vendor/lp-v9/diagrams kg=a42c4ff7c120 gen=aa6b4835b5bf overflow=5 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `index.js` — dispatch and the renderDiagram contract
@@ -19,8 +19,8 @@ Full index: `CLAUDE.index.md`
 | `types_manifest.json` | Machine-readable roster of every diagram kind, alias and minimal spec; checked against the live registry by tests |
 
 ## Who reads this (generated)
-- `index.js` ← imported by `bot/shared/services/quiz/transcript-quiz-figure-gates.js:18:b36a893b` · `bot/shared/services/quiz/transcript-quiz-figure.js:32:ac38be60`
-- `types_manifest.json` ← imported by `bot/shared/services/quiz/transcript-quiz-figure.js:34:0cde44c6`
+- `index.js` ← imported by `bot/shared/services/quiz/transcript-quiz-figure-gates.js:18:b36a893b` · `bot/shared/services/quiz/transcript-quiz-figure.js:33:ac38be60`
+- `types_manifest.json` ← imported by `bot/shared/services/quiz/transcript-quiz-figure.js:35:0cde44c6`
 
 ## Never (human)
 _None found in code comments, tests or git log for this directory._

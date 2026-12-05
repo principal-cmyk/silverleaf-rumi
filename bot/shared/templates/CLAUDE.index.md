@@ -19,19 +19,20 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 
 ## Who reads this (all, generated)
 - `latin-runs.js` ← imported by `bot/shared/templates/transcript-quiz-teacher.template.js:59:3e1953f3` · `bot/shared/templates/video-quiz-report.template.js:31:3e1953f3`
-- `quiz-brand.js` ← imported by `bot/shared/services/quiz/quiz-picture-chrome.js:19:3235a2e9` · `bot/shared/services/quiz/transcript-quiz-card.js:35:53120112` · `bot/shared/services/quiz/video-quiz-report.service.js:43:810f2c79` · `bot/shared/templates/transcript-quiz-teacher.template.js:58:fd73ea07` (+3: `python3 kg/kg.py who-reads quiz-brand.js`)
+- `quiz-brand.js` ← imported by `bot/shared/services/quiz/quiz-picture-chrome.js:19:3235a2e9` · `bot/shared/services/quiz/transcript-quiz-card.js:35:f79f20ae` · `bot/shared/services/quiz/transcript-quiz-figure.js:32:85ea25f1` · `bot/shared/services/quiz/video-quiz-report.service.js:43:810f2c79` (+5: `python3 kg/kg.py who-reads quiz-brand.js`)
 - `quiz-report.template.js` ← imported by `bot/shared/services/quiz/quiz-report.service.js:13:621ac8f6`
 - `reading-report.template.js` ← imported by `bot/shared/services/reading/report.service.js:26:961549ae`
 - `transcript-quiz-teacher.template.js` ← imported by `bot/shared/services/quiz/transcript-quiz-render.js:107:922a235e`
 - `video-quiz-leaderboard.template.js` ← imported by `bot/shared/services/quiz/video-quiz-report.service.js:836:4523b264`
 - `video-quiz-report.template.js` ← imported by `bot/shared/services/quiz/video-quiz-report.service.js:944:0e84884f`
 - `video-quiz-scorecard.template.js` ← imported by `bot/shared/services/quiz/video-quiz-scorecard.service.js:63:4a1a51ea` · `bot/shared/templates/video-quiz-leaderboard.template.js:60:de6c3e96`
-- env `QUIZ_URDU_SPACING_V2` read at `bot/shared/templates/quiz-brand.js:200:e41b88a4`
+- env `ORG_NAME` read at `bot/shared/templates/reading-report.template.js:474:cc9ad315`
+- env `QUIZ_URDU_SPACING_V2` read at `bot/shared/templates/quiz-brand.js:239:e41b88a4`
 
 ## Tests (all, generated)
-- `quiz-brand.js` ← `tests/quiz/plan-quiz-pdf.test.js` · `tests/quiz/teacher-artefact-type-floor.test.js` · `tests/quiz/transcript-quiz-teacher-template.test.js` · `tests/quiz/urdu-spacing-kill-switch.test.js`
+- `quiz-brand.js` ← `tests/quiz/brand-palette.test.js` · `tests/quiz/plan-quiz-pdf.test.js` · `tests/quiz/teacher-artefact-type-floor.test.js` · `tests/quiz/transcript-quiz-teacher-template.test.js` · `tests/quiz/urdu-spacing-kill-switch.test.js`
 - `quiz-report.template.js` ← `tests/quiz/quiz-report-template.test.js`
-- `reading-report.template.js` ← `tests/reports/reading-report-template.test.js`
+- `reading-report.template.js` ← `tests/quiz/brand-palette.test.js` · `tests/reports/reading-report-template.test.js`
 - `transcript-quiz-teacher.template.js` ← `tests/quiz/plan-quiz-pdf.test.js` · `tests/quiz/quiz-column-sum-katex.test.js` · `tests/quiz/quiz-equation-runs-katex.test.js` · `tests/quiz/quiz-rtl-languages.test.js` · `tests/quiz/quiz-stacked-fractions-katex.test.js` · `tests/quiz/quiz-typeset-maths-katex.test.js` (+13: `python3 kg/kg.py who-reads bot/shared/templates/transcript-quiz-teacher.template.js`)
 - `video-quiz-leaderboard.template.js` ← `tests/quiz/urdu-line-spacing.test.js` · `tests/quiz/urdu-spacing-kill-switch.test.js` · `tests/quiz/video-quiz-templates-brand.test.js`
 - `video-quiz-report.template.js` ← `tests/quiz/quiz-rtl-languages.test.js` · `tests/quiz/teacher-artefact-type-floor.test.js` · `tests/quiz/urdu-line-spacing.test.js` · `tests/quiz/urdu-spacing-kill-switch.test.js` · `tests/quiz/video-quiz-report-class-escape.test.js` · `tests/quiz/video-quiz-templates-brand.test.js`

@@ -1,4 +1,9 @@
 {
   "repo": "rumi-platform",
-  "no_door": ["tests/unit/sprint-1"]
+  "no_door": [
+    "tests/unit/sprint-1"
+  ],
+  "exclude": [
+    "**/silverleaf-*"
+  ]
 }

@@ -1,7 +1,7 @@
 # scripts — Operator and maintainer scripts: setup CLI, Meta registration, one-offs, demos
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=bot/scripts kg=352dd3f79384 gen=29ad75ae4640 overflow=33 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/scripts kg=944ab3c9ed3a gen=a3801306cad5 overflow=33 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `setup/` — the `rumi setup`, doctor, pair, graduate CLI code
@@ -20,9 +20,9 @@ Full index: `CLAUDE.index.md`
 | … | 22 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
-- table `users` (written by `observe-roster.js`) ← read by `bot/shared/database/bot-helpers.js:17:61dfd735`? · `bot/shared/database/queries.js:13:61dfd735`? (+54)
+- table `users` (written by `observe-roster.js`) ← read by `bot/shared/database/bot-helpers.js:17:61dfd735`? · `bot/shared/database/queries.js:13:61dfd735`? (+56)
 - column `users.phone_number` (written by `observe-roster.js`) ← read by `bot/shared/database/bot-helpers.js:19:6b9ae1f2` · `bot/shared/database/queries.js:106:fef21f32` (+33)
-- column `users.name` (written by `observe-roster.js`) ← read by `bot/shared/database/queries.js:106:fef21f32` · `bot/shared/services/coaching/coaching-session.service.js:43:3e063076` (+14)
+- column `users.name` (written by `observe-roster.js`) ← read by `bot/shared/database/queries.js:106:fef21f32` · `bot/shared/services/coaching/coaching-session.service.js:44:3e063076` (+14)
 - … 42 more → `CLAUDE.index.md`
 
 ## Never (human)

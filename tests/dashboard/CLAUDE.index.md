@@ -11,6 +11,8 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `admin-csp.test.js` | Pins dashboard/lib/admin-csp.js: strict per-response nonce CSP, no unsafe-inline, exact pinned script URLs |
 | `admin-views-raw-output.test.js` | Renders admin views with a hostile value each and checks no teacher or user text reaches the page as markup |
 | `ama-routes.test.js` | Mounts ama.routes.js over the real AMA service and fake Supabase; pins the routes no longer answering 500 |
+| `brand-theme.test.js` | (unmapped) |
+| `coaching-report-page.test.js` | (unmapped) |
 | `csp-actions-views.test.js` | Scans admin EJS views so every data-on-* handler used is registered with window.cspActions |
 | `csp-actions.test.js` | Loads csp-actions.js into jsdom and pins that only registered handlers run, never window globals |
 | `database-ssl.test.js` | Pins the dashboard Postgres pool dropping SSL with SUPABASE_DB_SSL=off for the local stack |
@@ -18,6 +20,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `github-api-not-found.test.js` | Pins getRepoTree answering "Branch not found" with the right branch name on a 404 (axios mocked) |
 | `portal-channels.test.js` | Pins GET /api/portal/channels env mapping: CHANNEL_DRIVER=none hides WhatsApp, PORTAL_CHAT_URL only if a web link |
 | `production-dependencies.test.js` | Pins that every package the dashboard and portal build require sits in dependencies, not devDependencies |
+| `report-brand.test.js` | (unmapped) |
 | `resend-email-lazy.test.js` | Pins the dashboard email service building its Resend client lazily so boot works without RESEND_API_KEY |
 | `safe-json.test.js` | Pins safeJson escaping <, >, & and U+2028/9 so data in an admin inline script cannot close the tag |
 

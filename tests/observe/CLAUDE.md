@@ -1,7 +1,7 @@
 # observe — Tests for the /observe coach feature: capture, form, debrief, teacher report
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=tests/observe kg=0294d43aef49 gen=ae0b4e383cb8 overflow=42 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=tests/observe kg=c00de4da5acf gen=ae0b4e383cb8 overflow=42 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `observe-wiring.test.js` — drives the live text and voice handlers

@@ -1,7 +1,7 @@
 # services — Business logic: auth, RBAC scopes, analytics, BYOF agent, SQS, email, API health
 Full index: `CLAUDE.index.md`
 
-<!-- kg:meta repo=rumi-platform dir=dashboard/services kg=7c9c19bb3f6c gen=0faa28ad95b4 overflow=78 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=dashboard/services kg=e3ec7c58c10c gen=77fb515728a1 overflow=81 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `materialized-views.service.js` — reads mv_* stats views, applies partner scopes, refreshes them
@@ -17,13 +17,13 @@ Full index: `CLAUDE.index.md`
 | `materialized-views.service.js` | Reads mv_dashboard_stats, mv_users_activity, mv_retention_cohorts and refreshes them; tracks mv_view_refresh_status. |
 | `github-api.service.js` | Fetches files, directories and trees from GitHub repos so the BYOF agent can read code remotely. |
 | `ama.service.js` | Stores AMA chats (ama_conversations, ama_messages); open-source build answers with a feature-disabled message. |
-| … | 25 more → `CLAUDE.index.md` |
+| … | 26 more → `CLAUDE.index.md` |
 
 ## Who reads this (generated)
-- table `users` (written by `password-reset.service.js`) ← read by `bot/scripts/attendance/link-school.js:50:a67cfd10`? · `bot/scripts/generate-coaching-excel.js:56:61dfd735`? (+54)
-- table `dashboard_users` (written by `auth.service.js` (+2)) ← read by `dashboard/index.js:484:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? (+8)
+- table `users` (written by `password-reset.service.js`) ← read by `bot/scripts/attendance/link-school.js:50:a67cfd10`? · `bot/scripts/generate-coaching-excel.js:56:61dfd735`? (+56)
+- table `dashboard_users` (written by `auth.service.js` (+2)) ← read by `dashboard/index.js:499:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? (+8)
 - table `users` whole row (`*`) (written by `password-reset.service.js`) ← read by `bot/shared/database/bot-helpers.js:18:d2b02c3e`? · `bot/shared/database/queries.js:14:77bc023b`? (+4)
-- … 73 more → `CLAUDE.index.md`
+- … 74 more → `CLAUDE.index.md`
 
 ## Never (human)
 - Do not require the bot's modules here; the dashboard deploys without bot/ (lib/portal-channels.js:13)
@@ -33,7 +33,7 @@ Full index: `CLAUDE.index.md`
 ## Tests (generated)
 - `dashboard/tests/redis-cache.test.js` (github-api.service.js, redis-cache.service.js)
 - `tests/observe/observe-portal-coach.service.test.js` (coach-observations.service.js, coach-section-b.js)
-- … 21 more → `CLAUDE.index.md`
+- … 22 more → `CLAUDE.index.md`
 
 ## Related (generated)
 - docs: `dashboard/CLAUDE.md`?

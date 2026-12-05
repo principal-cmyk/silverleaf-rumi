@@ -17,6 +17,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `coach-observations.service.js` | Builds the coach's portal "My observations" view from observation_schedules, coaching_sessions, leader_schools, users. |
 | `coach-section-b.js` | Maps coaching_sessions.analysis_data section_b/lp_fidelity to a whitelisted lesson-plan-fidelity view for coaches. |
 | `coaching-observability.service.js` | Paginated, filtered coaching session list and detail queries (coaching_sessions joined to users) with RLS client. |
+| `coaching-report.service.js` | (unmapped) |
 | `code-chunker.service.js` | Splits source files into function/class chunks by regex for the BYOF code search index. |
 | `code-embedder.service.js` | Creates OpenAI text-embedding-3-small embeddings for code chunks used by BYOF vector search. |
 | `email.service.js` | Nodemailer (SMTP/Gmail) sender for dashboard invitation and notification emails. |
@@ -38,40 +39,41 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 | `wordcloud.service.js` | Builds word-frequency data from conversations/chat_sessions messages with stop-word filtering. |
 
 ## Who reads this (all, generated)
-- `access-scope.service.js` ← imported by `dashboard/index.js:78:1e0a6ccd` · `dashboard/services/invitation.service.js:15:cfcf45a5`
+- `access-scope.service.js` ← imported by `dashboard/index.js:83:1e0a6ccd` · `dashboard/services/invitation.service.js:15:cfcf45a5`
 - `ama.service.js` ← imported by `dashboard/routes/ama.routes.js:21:cc7134d2` · `dashboard/workers/portal-sqs-worker.js:214:cc7134d2`
-- `auth.service.js` ← imported by `dashboard/index.js:28:8ef35abd` · `dashboard/routes/settings.js:8:fffb4120`
+- `auth.service.js` ← imported by `dashboard/index.js:30:8ef35abd` · `dashboard/routes/settings.js:8:fffb4120`
 - `brief.service.js` ← imported by `dashboard/routes/brief.routes.js:22:daa0bedd`
 - `byof-agent.service.js` ← imported by `dashboard/routes/byof.routes.js:11:16a032fb`
 - `byof.service.js` ← imported by `dashboard/routes/byof.routes.js:10:f7ffd89f` · `dashboard/services/byof-agent.service.js:14:236f5ba4`
 - `coach-observations.service.js` ← imported by `dashboard/routes/portal-coach.routes.js:20:18aa7f56` · `dashboard/routes/portal.routes.js:41:7ca4d61c`
 - `coach-section-b.js` ← imported by `dashboard/services/coach-observations.service.js:49:671b315c`
-- `coaching-observability.service.js` ← imported by `dashboard/index.js:52:7a03acff`
+- `coaching-observability.service.js` ← imported by `dashboard/index.js:57:7a03acff`
+- `coaching-report.service.js` ← imported by `dashboard/index.js:54:d87c3528`
 - `github-api.service.js` ← imported by `dashboard/services/byof-agent.service.js:16:30db2334` · `dashboard/services/redis-cache.service.js:9:30db2334`
-- `gpt-cache.service.js` ← imported by `dashboard/index.js:58:e2d25ad0` · `dashboard/services/transcript-processor.service.js:13:1cac73a0`
-- `invitation.service.js` ← imported by `dashboard/index.js:84:8f00ab4b`
-- `materialized-views.service.js` ← imported by `dashboard/database/queries.js:13:3d4e1345` · `dashboard/index.js:81:3d7a2e1b` · `dashboard/services/mv-refresh-scheduler.service.js:20:6b533c81` · `dashboard/services/retention.service.js:13:6b533c81`
-- `mv-refresh-scheduler.service.js` ← imported by `dashboard/index.js:3414:701d14a4`
+- `gpt-cache.service.js` ← imported by `dashboard/index.js:63:e2d25ad0` · `dashboard/services/transcript-processor.service.js:13:1cac73a0`
+- `invitation.service.js` ← imported by `dashboard/index.js:89:8f00ab4b`
+- `materialized-views.service.js` ← imported by `dashboard/database/queries.js:13:3d4e1345` · `dashboard/index.js:86:3d7a2e1b` · `dashboard/services/mv-refresh-scheduler.service.js:20:6b533c81` · `dashboard/services/retention.service.js:13:6b533c81`
+- `mv-refresh-scheduler.service.js` ← imported by `dashboard/index.js:3466:701d14a4`
 - `password-reset.service.js` ← imported by `dashboard/routes/portal.routes.js:557:428c28e7`
-- `r2.service.js` ← imported by `dashboard/index.js:91:9abc3fe3` · `dashboard/routes/portal.routes.js:35:193f114b`
+- `r2.service.js` ← imported by `dashboard/index.js:96:9abc3fe3` · `dashboard/routes/portal.routes.js:35:193f114b`
 - `redis-cache.service.js` ← imported by `dashboard/services/byof-agent.service.js:15:1bd19dde`
-- `resend-email.service.js` ← imported by `dashboard/index.js:87:812c3951` · `dashboard/routes/settings.js:9:72f2cdfb`
-- `retention.service.js` ← imported by `dashboard/index.js:72:18ebac15`
-- `transcript-processor.service.js` ← imported by `dashboard/index.js:94:fce50392` · `dashboard/workers/portal-sqs-worker.js:55:ff7cdd25` · `dashboard/scripts/backfill-processed-transcripts.js:17:4befdff3`
-- `transcript-ux-helpers.service.js` ← imported by `dashboard/index.js:55:e8dd245d`
-- `video-observability.service.js` ← imported by `dashboard/index.js:63:eafba43c`
-- `whatsapp-broadcast.service.js` ← imported by `dashboard/index.js:2711:c1295629`
+- `resend-email.service.js` ← imported by `dashboard/index.js:92:812c3951` · `dashboard/routes/settings.js:9:72f2cdfb`
+- `retention.service.js` ← imported by `dashboard/index.js:77:18ebac15`
+- `transcript-processor.service.js` ← imported by `dashboard/index.js:99:fce50392` · `dashboard/workers/portal-sqs-worker.js:55:ff7cdd25` · `dashboard/scripts/backfill-processed-transcripts.js:17:4befdff3`
+- `transcript-ux-helpers.service.js` ← imported by `dashboard/index.js:60:e8dd245d`
+- `video-observability.service.js` ← imported by `dashboard/index.js:68:eafba43c`
+- `whatsapp-broadcast.service.js` ← imported by `dashboard/index.js:2763:c1295629`
 - `wordcloud.service.js` ← imported by `dashboard/routes/wordcloud.js:7:84d60556`
-- column `dashboard_users.email` (written by `auth.service.js`) ← read by `dashboard/index.js:485:f2112f9b` · `dashboard/services/byof.service.js:359:3df8e978`
+- column `dashboard_users.email` (written by `auth.service.js`) ← read by `dashboard/index.js:500:f2112f9b` · `dashboard/services/byof.service.js:359:3df8e978`
 - column `dashboard_users.is_active` (written by `auth.service.js`) ← read by `dashboard/services/byof.service.js:359:3df8e978`
 - column `dashboard_users.role` (written by `auth.service.js`) ← read by `dashboard/services/byof.service.js:359:3df8e978`
-- column `dashboard_users.username` (written by `auth.service.js`) ← read by `dashboard/index.js:485:f2112f9b` · `dashboard/services/ama.service.js:185:0c330467` · `dashboard/services/byof.service.js:359:3df8e978`
+- column `dashboard_users.username` (written by `auth.service.js`) ← read by `dashboard/index.js:500:f2112f9b` · `dashboard/services/ama.service.js:185:0c330467` · `dashboard/services/byof.service.js:359:3df8e978`
 - table `dashboard_users` whole row (`*`) (written by `byof.service.js`) ← read by `dashboard/services/auth.service.js:19:d2b02c3e`?
 - table `users` whole row (`*`) (written by `password-reset.service.js`) ← read by `bot/shared/database/bot-helpers.js:18:d2b02c3e`? · `bot/shared/database/queries.js:14:77bc023b`? · `bot/shared/utils/telemetry.js:74:7a0c163a`? · `dashboard/database/queries.js:687:7a0c163a`? (+2: `python3 kg/kg.py who-reads users`)
 - table `access_scopes` (written by `access-scope.service.js`) ← read by `dashboard/services/auth.service.js:43:2be8f4d7`?
-- table `dashboard_users` (written by `auth.service.js`, `byof.service.js`, `invitation.service.js`) ← read by `dashboard/index.js:484:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? · `dashboard/middleware/rbac/feature-access.js:53:9a69d293`? · `dashboard/middleware/rbac/rbac.js:49:9a69d293`? (+6: `python3 kg/kg.py who-reads dashboard_users`)
-- table `invitations` (written by `invitation.service.js`) ← read by `dashboard/index.js:1982:535a79c0`?
-- table `users` (written by `password-reset.service.js`) ← read by `bot/scripts/attendance/link-school.js:50:a67cfd10`? · `bot/scripts/generate-coaching-excel.js:56:61dfd735`? · `bot/scripts/observe-roster.js:80:355943ca`? · `bot/shared/database/bot-helpers.js:17:61dfd735`? (+52: `python3 kg/kg.py who-reads users`)
+- table `dashboard_users` (written by `auth.service.js`, `byof.service.js`, `invitation.service.js`) ← read by `dashboard/index.js:499:36baffc0`? · `dashboard/middleware/auth.js:76:9a69d293`? · `dashboard/middleware/rbac/feature-access.js:53:9a69d293`? · `dashboard/middleware/rbac/rbac.js:49:9a69d293`? (+6: `python3 kg/kg.py who-reads dashboard_users`)
+- table `invitations` (written by `invitation.service.js`) ← read by `dashboard/index.js:2034:535a79c0`?
+- table `users` (written by `password-reset.service.js`) ← read by `bot/scripts/attendance/link-school.js:50:a67cfd10`? · `bot/scripts/generate-coaching-excel.js:56:61dfd735`? · `bot/scripts/observe-roster.js:80:355943ca`? · `bot/shared/database/bot-helpers.js:17:61dfd735`? (+54: `python3 kg/kg.py who-reads users`)
 - env `ANTHROPIC_API_KEY` read at `dashboard/services/byof-agent.service.js:22:4eda5959`
 - env `BOT_DOMAIN` read at `dashboard/services/whatsapp-broadcast.service.js:21:ba0a0ce3`
 - env `DASHBOARD_URL` read at `dashboard/services/email.service.js:33:05b8d0f2` · `dashboard/services/resend-email.service.js:15:05b8d0f2`
@@ -122,6 +124,7 @@ Every row the door could not hold, ungrouped. Not auto-loaded; same hop as `CLAU
 - `byof.service.js` ← `dashboard/tests/byof-service.test.js`
 - `coach-observations.service.js` ← `tests/observe/observe-portal-coach.service.test.js`
 - `coach-section-b.js` ← `tests/observe/observe-portal-coach.service.test.js`
+- `coaching-report.service.js` ← `tests/dashboard/coaching-report-page.test.js`
 - `code-chunker.service.js` ← `dashboard/tests/code-chunker.test.js`
 - `code-embedder.service.js` ← `dashboard/tests/embedder.test.js`
 - `github-api.service.js` ← `dashboard/tests/github-api.test.js` · `dashboard/tests/redis-cache.test.js` · `tests/dashboard/github-api-not-found.test.js`

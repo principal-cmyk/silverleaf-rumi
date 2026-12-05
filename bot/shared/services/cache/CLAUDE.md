@@ -1,6 +1,6 @@
 # cache — Redis client shared by rate limits, dedup, sessions, locks and observe state
 
-<!-- kg:meta repo=rumi-platform dir=bot/shared/services/cache kg=7e53ae833491 gen=0c1048bc28ea overflow=0 rendered=2026-10-29 kg.py=1.1.0 -->
+<!-- kg:meta repo=rumi-platform dir=bot/shared/services/cache kg=0afeedbcdb92 gen=59438353d55c overflow=0 rendered=2026-12-05 kg.py=1.1.0 -->
 
 ## Entry points
 - `railway-redis.service.js` — the one exported instance; check isAvailable() paths before assuming Redis is up
@@ -12,7 +12,7 @@
 | `railway-redis.service.js` | Redis client for rate limiting, webhook dedup, session cache and distributed locks; handlers share one instance |
 
 ## Who reads this (generated)
-- `railway-redis.service.js` ← imported by `bot/shared/handlers/image-message.handler.js:23:52aaec2d` · `bot/shared/handlers/text-message.handler.js:9:52aaec2d` (+50)
+- `railway-redis.service.js` ← imported by `bot/shared/handlers/image-message.handler.js:23:52aaec2d` · `bot/shared/handlers/text-message.handler.js:9:52aaec2d` (+51)
 - env read here: `NODE_ENV` · `REDIS_URL`
 
 ## Never (human)
