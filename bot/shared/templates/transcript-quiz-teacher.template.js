@@ -664,4 +664,5 @@ body{background:#eef1f0;font-family:${bodyFam};color:#2b3040}
 </body></html>`;
 }
 
-module.exports = renderTranscriptQuizTeacherHtml;
+// Stock palette colours become the deployment's own brand colours (identity when none is configured).
+module.exports = Object.assign((...args) => require('./quiz-brand').rebrand(renderTranscriptQuizTeacherHtml(...args)), renderTranscriptQuizTeacherHtml);

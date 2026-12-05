@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= title %> - Rumi Observability Portal</title>
+  <title><%= title %> - <%= (typeof brand !== 'undefined' && brand.orgName) || 'Rumi' %> Observability Portal</title>
   <link rel="icon" type="image/png" href="/images/rumi-logo.png">
   <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/brand-theme.css">
   <style>
     .chat-container {
       height: calc(100vh - 280px);

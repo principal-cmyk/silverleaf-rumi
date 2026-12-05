@@ -24,6 +24,7 @@ const GPT5MiniService = require('../../gpt5-mini.service');
 const { logToFile } = require('../../../utils/logger');
 const { KISWAHILI_STYLE } = require('../kiswahili-style');
 
+const { reportVoiceGuide } = require('../../../config/report-voice');
 const LANG_NAME = { en: 'English', ur: 'Urdu', ar: 'Arabic', sw: 'Kiswahili' };
 const RTL_LANGS = new Set(['ur', 'ar']);
 
@@ -94,7 +95,7 @@ function buildPrompt(analysis, { transcript, trend = [], language, teacherName }
 
 Use the TRANSCRIPT as source of truth. Find what is UNIQUELY hers — a signature move, how she talks to children, how she connects ideas — and ground every claim in something she actually did. Tie it to the ${fw} lens (clarity, student involvement, questioning, classroom management) honestly, but lead with humanity. Address her as "you".
 
-${langRules(language)}
+${langRules(language)}${reportVoiceGuide()}
 
 Return STRICT JSON:
 {

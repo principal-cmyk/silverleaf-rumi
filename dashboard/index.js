@@ -51,6 +51,7 @@ const {
 // Coaching Observability Service
 const { getSessionReport, getTeacherTrend, buildReportView } = require('./services/coaching-report.service');
 const { getReportBrand, logoFile } = require('./config/report-brand');
+const { buildThemeCss } = require('./lib/brand-theme');
 const { getCoachingSessions, getStatusStats } = require('./services/coaching-observability.service');
 
 // Transcript UX Helpers 
@@ -182,6 +183,15 @@ if (!ADMIN_PASSWORD_HASH) {
 // Middleware
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
+// The organisation's colours and fonts for every admin view (lib/brand-theme.js); empty when none are configured.
+const BRAND_THEME_CSS = buildThemeCss();
+app.get('/css/brand-theme.css', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300').type('text/css').send(BRAND_THEME_CSS);
+});
+app.use((req, res, next) => {
+  res.locals.brand = getReportBrand();
+  next();
+});
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Latency logging middleware 

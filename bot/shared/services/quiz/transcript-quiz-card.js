@@ -32,7 +32,7 @@ const { resolveUx } = require('../../config/ux-strings');
 const { isRTL } = require('../../config/supported-languages');
 // The Urdu line pitch every quiz surface shares, measured from Nastaliq's ink,
 // and its kill switch.
-const { NASTALIQ, urduSpacingV2 } = require('../../templates/quiz-brand');
+const { NASTALIQ, urduSpacingV2, rebrand } = require('../../templates/quiz-brand');
 
 const CARD_WIDTH = 1080;
 
@@ -123,7 +123,7 @@ function renderQuestionCardHtml({ stem, options, displayOrder, figureSvg = null,
   // list built above, which names exactly the buttons this card's question
   // will send.
   const footText = multi ? resolveUx('vqMultiCardFoot', { language }) : footer;
-  return `<html lang="${esc(language || 'en')}" dir="${dir}"><head><meta charset="utf-8"><style>
+  return rebrand(`<html lang="${esc(language || 'en')}" dir="${dir}"><head><meta charset="utf-8"><style>
 ${css}${maths ? `\n${mathCss()}` : ''}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#FFFFFF}
@@ -152,7 +152,7 @@ ${fig}
 <div class="stem" dir="${dir}">${stemHtml}</div>
 ${cue}${rows}
 <div class="foot">${esc(footText)}</div>
-</div></body></html>`;
+</div></body></html>`);
 }
 
 async function renderQuestionCardPng(data) {

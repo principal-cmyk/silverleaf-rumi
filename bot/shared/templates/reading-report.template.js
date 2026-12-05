@@ -21,6 +21,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { reportColours, reportLogo } = require('../config/report-colours');
 
 const FONT_DIR = path.join(__dirname, '..', 'fonts');
 const ASSETS_DIR = path.join(__dirname, '..', 'assets');
@@ -104,7 +105,7 @@ function escapeHtml(str) {
 
 // ─── Section renderers ───────────────────────────────────────────────
 
-function renderHeader(data, logoB64) {
+function renderHeader(data, logoB64, logoMime = 'image/png', logoAlt = 'Rumi') {
   const wcpmInt = Math.round(data.wcpm || 0);
   const performance = getPerformanceLevel(data.benchmark?.onTrack, data.benchmark?.percentileRank);
   // Subtitle reflects whether comprehension was tested.
@@ -114,7 +115,7 @@ function renderHeader(data, logoB64) {
   return `
 <div class="header">
   <div class="header-left">
-    ${logoB64 ? `<img src="data:image/png;base64,${logoB64}" alt="Rumi" class="header-logo">` : ''}
+    ${logoB64 ? `<img src="data:${logoMime};base64,${logoB64}" alt="${logoAlt}" class="header-logo">` : ''}
     <div class="header-text-block">
       <div class="header-title">Reading Assessment</div>
       <div class="header-subtitle">${subtitle}</div>
@@ -466,7 +467,11 @@ html, body { font-family:'Lexend', sans-serif; font-size:10pt; color:#000; backg
 // ─── Public API ──────────────────────────────────────────────────────
 function renderReadingReportHtml(reportData) {
   const fonts = getFonts();
-  const logo = getLogo();
+  // The header band is the primary colour, so the deployment's white logo goes on it; otherwise the stock logo.
+  const brandLogo = reportLogo(true);
+  const logo = brandLogo ? brandLogo.b64 : getLogo();
+  const logoMime = brandLogo ? brandLogo.mime : 'image/png';
+  const logoAlt = brandLogo ? (process.env.ORG_NAME || '').trim() || 'Logo' : 'Rumi';
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -476,7 +481,7 @@ function renderReadingReportHtml(reportData) {
 <style>${buildStyles(fonts)}</style>
 </head>
 <body>
-${renderHeader(reportData, logo)}
+${renderHeader(reportData, logo, logoMime, escapeHtml(logoAlt))}
 ${renderStudentInfo(reportData)}
 ${renderPassage(reportData)}
 ${renderFluencyMetrics(reportData)}
@@ -490,4 +495,9 @@ ${renderFooter(reportData)}
 </html>`;
 }
 
-module.exports = renderReadingReportHtml;
+// The deployment's primary colour replaces the stock navy and blue (the header band and the "Proficient" level).
+module.exports = (reportData) => {
+  const html = renderReadingReportHtml(reportData);
+  const brand = reportColours();
+  return brand ? html.split('#1e3a5f').join(brand.primary).split('#2563eb').join(brand.primary) : html;
+};

@@ -327,4 +327,5 @@ function renderQuizReportHtml(reportData) {
 </html>`;
 }
 
-module.exports = renderQuizReportHtml;
+// Stock palette colours become the deployment's own brand colours (identity when none is configured).
+module.exports = Object.assign((...args) => require('./quiz-brand').rebrand(renderQuizReportHtml(...args)), renderQuizReportHtml);

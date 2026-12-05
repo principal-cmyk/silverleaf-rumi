@@ -7,6 +7,9 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // The brand colour: Tailwind's indigo by default, replaced by /css/brand-theme.css (lib/brand-theme.js).
+        indigo: Object.fromEntries([50, 100, 200, 300, 400, 500, 600, 700, 800, 900].map(
+          (n) => [n, `rgb(var(--indigo-${n}) / <alpha-value>)`])),
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
