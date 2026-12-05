@@ -75,6 +75,18 @@ async function say(user, text) {
 
 const replies = () => mockSendMessage.mock.calls.map((c) => c[1]);
 
+// The fixtures name 30 Sep 2026; the 62-day correction window would reject it once
+// the real clock moves past 1 Dec 2026. Freeze only Date so promises/timers stay real.
+const FROZEN_NOW = new Date('2026-10-15T09:00:00Z');
+beforeAll(() => {
+  jest.useFakeTimers({
+    now: FROZEN_NOW,
+    doNotFake: ['nextTick', 'setImmediate', 'clearImmediate', 'setTimeout', 'clearTimeout',
+      'setInterval', 'clearInterval', 'queueMicrotask', 'performance', 'hrtime'],
+  });
+});
+afterAll(() => { jest.useRealTimers(); });
+
 beforeEach(() => {
   jest.clearAllMocks();
   mockRedis.clear();
