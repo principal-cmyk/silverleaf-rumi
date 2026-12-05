@@ -5,6 +5,8 @@
  */
 
 require('dotenv').config();
+// Local dev: also pick up the repo-root .env (dotenv never overrides vars already set).
+require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
 const express = require('express');
 const session = require('express-session');
 const RedisStore = require('connect-redis').default;
